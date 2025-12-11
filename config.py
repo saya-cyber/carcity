@@ -1,0 +1,2 @@
+SQLALCHEMY_DATABASE_URI = 'postgresql://postgres:12345@db:5432/carcity_db'
+SQLALCHEMY_TRACK_MODIFICATIONS = False
